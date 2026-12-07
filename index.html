@@ -31,7 +31,7 @@ h1{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;mar
 <div class="wrap">
 <header>
   <h1>Odyssey in Another World</h1>
-  <span class="meta">demo &middot; endings found <span id="found">0</span> of <span id="total">14</span></span>
+  <span class="meta">demo &middot; endings found <span id="found">0</span> of <span id="total">15</span></span>
 </header>
 
 <style>
@@ -45,7 +45,7 @@ button .k{flex:none}
 </style>
 <main style="display:flex;flex-direction:column;gap:1.25rem">
   <p id="place">Troy</p>
-  <p id="story">Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years.</p>
+  <p id="story">Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years. The Greek fleet is quarrelling. Some want to sail at once. Agamemnon, the high king, wants everyone to stay and sacrifice to Athena first.</p>
   <p id="src"></p>
   <ul id="choices"><li><button type="button" id="c0"><span class="k">1</span><span>Set sail for home</span></button></li></ul>
 </main>
@@ -72,8 +72,9 @@ footer{font-size:.75rem;color:var(--faint)}
 // Each scene: place, text, and choices. A choice leads to another scene; homer:true marks the poem's own path.
 // Scenes whose name starts with e_ are endings.
 var S={
-start:{place:"Troy",text:"Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years.",
-  c:[{t:"Set sail for home",to:"cave",skip:true}]},
+start:{src:"Odyssey 3.130–164; 9.37–40",place:"Troy",text:"Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years. The Greek fleet is quarrelling. Some want to sail at once. Agamemnon, the high king, wants everyone to stay and sacrifice to Athena first.",
+  c:[{t:"Set sail for home",to:"cave"},
+     {t:"Follow Agamemnon first",to:"e_agamemnon"}]},
 
 cave:{src:"Odyssey 9.216–230",place:"A cave on a strange shore",text:"The cave is full of cheeses and penned lambs. Its owner is out. Your men beg you: take the food and get back to the ships. You are curious about the host.",
   c:[{t:"Wait in the cave to meet the owner",to:"trapped",homer:true},
@@ -110,6 +111,8 @@ ithaca:{src:"Odyssey 13.429–438; 16.245–253",place:"Ithaca, twenty years aft
      {t:"Reveal yourself to Penelope in secret first",to:"e_penelope"},
      {t:"Offer the suitors a deal: repay everything and leave",to:"e_deal"}]},
 
+e_agamemnon:{src:"Odyssey 3.141–164 (the quarrel); 11.405–426 (Agamemnon's death)",end:"The feast at Mycenae",text:"You stay for the sacrifices and sail on in Agamemnon's fleet as his guest. At Mycenae his wife Clytemnestra and her lover Aegisthus have a feast ready. He is cut down at the table, and his companions with him.",
+  note:"In Homer, Odysseus does turn back to please Agamemnon, then goes his own way. Agamemnon's murder is the poem's warning of what might be waiting in Ithaca."},
 e_season:{src:"Departs from Odyssey 9.224–229, where the crew ask to leave",end:"Home in a season",text:"All twelve ships reach Ithaca before winter. Telemachus grows up with a father. Penelope never weaves a shroud. No bard ever sings of it, because nothing happened.",
   note:"This world keeps six hundred men alive and loses the poem."},
 e_guest:{src:"Departs from Odyssey 9.224–230; the wine is from 9.196–211",end:"The good guest",text:"Polyphemus comes home to a skin of strong wine and no strangers. He drinks alone and sleeps. You are already at sea. Nobody is eaten, nobody is blinded, and the fleet sails on.",
