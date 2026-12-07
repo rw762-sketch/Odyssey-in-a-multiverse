@@ -37,6 +37,7 @@ h1{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;mar
 <style>
 #place{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--faint);margin:0}
 #story{font-family:var(--display);font-size:1.5rem;line-height:1.4;margin:0;text-wrap:pretty}
+#src{font-size:.75rem;color:var(--faint);margin:0}
 #choices{display:flex;flex-direction:column;gap:.6rem;margin:0;padding:0;list-style:none}
 button{font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--rule);padding:.7rem .9rem;text-align:left;width:100%;cursor:pointer;display:flex;gap:.75rem}
 button:hover,button:focus-visible{background:var(--ink);color:var(--paper);outline:none}
@@ -45,6 +46,7 @@ button .k{flex:none}
 <main style="display:flex;flex-direction:column;gap:1.25rem">
   <p id="place">Troy</p>
   <p id="story">Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years.</p>
+  <p id="src"></p>
   <ul id="choices"><li><button type="button" id="c0"><span class="k">1</span><span>Set sail for home</span></button></li></ul>
 </main>
 
@@ -73,75 +75,75 @@ var S={
 start:{place:"Troy",text:"Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years.",
   c:[{t:"Set sail for home",to:"cave",skip:true}]},
 
-cave:{place:"A cave on a strange shore",text:"The cave is full of cheeses and penned lambs. Its owner is out. Your men beg you: take the food and get back to the ships. You are curious about the host.",
+cave:{src:"Odyssey 9.216–230",place:"A cave on a strange shore",text:"The cave is full of cheeses and penned lambs. Its owner is out. Your men beg you: take the food and get back to the ships. You are curious about the host.",
   c:[{t:"Wait in the cave to meet the owner",to:"trapped",homer:true},
      {t:"Take the food and leave, as the men ask",to:"e_season"},
      {t:"Leave your best wine as a gift and go",to:"e_guest"}]},
 
-trapped:{place:"The Cyclops's cave",text:"The owner is Polyphemus, a giant with one eye. He rolls a boulder across the door and eats two of your men. You pour him wine. He asks for your name.",
+trapped:{src:"Odyssey 9.240–293, 9.353–367",place:"The Cyclops's cave",text:"The owner is Polyphemus, a giant with one eye. He rolls a boulder across the door and eats two of your men. You pour him wine. He asks for your name.",
   c:[{t:"Say your name is Nobody",to:"escape",homer:true},
      {t:"Tell him the truth: Odysseus of Ithaca",to:"e_cave"},
      {t:"Say nothing, and kill him with your sword once he sleeps",to:"e_boulder"}]},
 
-escape:{place:"At sea, off the Cyclops's shore",text:"You blinded him as he slept and rode out under his sheep. Your ship is pulling away. He stands on the cliff, roaring, and still does not know who did this to him.",
+escape:{src:"Odyssey 9.424–505",place:"At sea, off the Cyclops's shore",text:"You blinded him as he slept and rode out under his sheep. Your ship is pulling away. He stands on the cliff, roaring, and still does not know who did this to him.",
   c:[{t:"Shout your real name across the water",to:"winds",homer:true},
      {t:"Row away in silence",to:"e_nobody"},
      {t:"Shout a dead man's name: Achilles",to:"e_achilles"}]},
 
-winds:{place:"In sight of Ithaca",text:"He heard your name and prayed to his father Poseidon to ruin you. Then Aeolus, keeper of the winds, gave you a bag with every storm tied inside. You have steered nine days without sleep. You can see the fires of Ithaca. Your crew think the bag holds gold.",
+winds:{src:"Odyssey 9.526–535 (the curse); 10.19–33 (the bag of winds)",place:"In sight of Ithaca",text:"He heard your name and prayed to his father Poseidon to ruin you. Then Aeolus, keeper of the winds, gave you a bag with every storm tied inside. You have steered nine days without sleep. You can see the fires of Ithaca. Your crew think the bag holds gold.",
   c:[{t:"Sleep at last",to:"sirens",homer:true},
      {t:"Tell the crew what is in the bag",to:"e_early"}]},
 
-sirens:{place:"Near the Sirens' island",text:"The crew opened the bag while you slept, and the storms blew you back across the sea. Giants sank eleven of your ships. One is left. Circe has warned you that the Sirens' song kills whoever hears it.",
+sirens:{src:"Odyssey 10.34–55, 10.118–132; 12.39–54 (Circe's warning)",place:"Near the Sirens' island",text:"The crew opened the bag while you slept, and the storms blew you back across the sea. Giants sank eleven of your ships. One is left. Circe has warned you that the Sirens' song kills whoever hears it.",
   c:[{t:"Wax for the crew; you listen, tied to the mast",to:"calypso",homer:true},
      {t:"Wax in your own ears too",to:"calypso"},
      {t:"Listen with your hands free",to:"e_sirens"}]},
 
-calypso:{place:"Ogygia, Calypso's island",text:"Your men ate the cattle of the Sun, and Zeus broke the last ship with lightning. Every man is dead. You have lived seven years with the goddess Calypso. She offers to make you immortal.",
+calypso:{src:"Odyssey 12.403–419; 5.203–210; 7.255–258",place:"Ogygia, Calypso's island",text:"Your men ate the cattle of the Sun, and Zeus broke the last ship with lightning. Every man is dead. You have lived seven years with the goddess Calypso. She offers to make you immortal.",
   c:[{t:"Refuse, and build a raft",to:"ithaca",homer:true},
      {t:"Accept",to:"e_immortal"},
      {t:"Refuse the gift, but stay with her",to:"e_stay"}]},
 
-ithaca:{place:"Ithaca, twenty years after you left",text:"You are home. One hundred and eight suitors fill your hall, eat your herds and court your wife. Athena has made you look like an old beggar.",
+ithaca:{src:"Odyssey 13.429–438; 16.245–253",place:"Ithaca, twenty years after you left",text:"You are home. One hundred and eight suitors fill your hall, eat your herds and court your wife. Athena has made you look like an old beggar.",
   c:[{t:"Stay disguised and wait for your moment",to:"e_homer",homer:true},
      {t:"Walk in and announce that the king is back",to:"e_door"},
      {t:"Reveal yourself to Penelope in secret first",to:"e_penelope"},
      {t:"Offer the suitors a deal: repay everything and leave",to:"e_deal"}]},
 
-e_season:{end:"Home in a season",text:"All twelve ships reach Ithaca before winter. Telemachus grows up with a father. Penelope never weaves a shroud. No bard ever sings of it, because nothing happened.",
+e_season:{src:"Departs from Odyssey 9.224–229, where the crew ask to leave",end:"Home in a season",text:"All twelve ships reach Ithaca before winter. Telemachus grows up with a father. Penelope never weaves a shroud. No bard ever sings of it, because nothing happened.",
   note:"This world keeps six hundred men alive and loses the poem."},
-e_guest:{end:"The good guest",text:"Polyphemus comes home to a skin of strong wine and no strangers. He drinks alone and sleeps. You are already at sea. Nobody is eaten, nobody is blinded, and the fleet sails on.",
+e_guest:{src:"Departs from Odyssey 9.224–230; the wine is from 9.196–211",end:"The good guest",text:"Polyphemus comes home to a skin of strong wine and no strangers. He drinks alone and sleeps. You are already at sea. Nobody is eaten, nobody is blinded, and the fleet sails on.",
   note:"The Cyclops episode is the poem's great test of hospitality. Here the guest behaves, so the host is never tested."},
-e_cave:{end:"Dead in the cave",text:"You blind him anyway. He screams that Odysseus is killing him, and this time the other Cyclopes understand and come. Nobody leaves the cave.",
+e_cave:{src:"Departs from Odyssey 9.364–367; compare 9.403–412",end:"Dead in the cave",text:"You blind him anyway. He screams that Odysseus is killing him, and this time the other Cyclopes understand and come. Nobody leaves the cave.",
   note:"In Homer the false name is what saves him: the neighbours hear that Nobody is hurting Polyphemus and go home."},
-e_boulder:{end:"The boulder",text:"He dies in his sleep. Then you and your men put your shoulders to the stone across the door. It does not move. Only he could lift it.",
+e_boulder:{src:"Odyssey 9.299–305, where he considers this and stops",end:"The boulder",text:"He dies in his sleep. Then you and your men put your shoulders to the stone across the door. It does not move. Only he could lift it.",
   note:"Homer's Odysseus thinks of this plan and drops it for exactly this reason. Force fails here; only a trick opens the door."},
-e_nobody:{end:"Nobody",text:"With no name to curse, Poseidon is never called. You reach Ithaca within the year with most of your men. You are safe, and you are not famous. The man who beat the Cyclops is called Nobody forever.",
+e_nobody:{src:"Departs from Odyssey 9.500–505",end:"Nobody",text:"With no name to curse, Poseidon is never called. You reach Ithaca within the year with most of your men. You are safe, and you are not famous. The man who beat the Cyclops is called Nobody forever.",
   note:"This world shows the trade at the centre of the poem: his name costs him ten years and every companion."},
-e_achilles:{end:"A dead man's name",text:"Polyphemus prays for Achilles to suffer. Achilles is already among the dead, so the curse has nowhere to land. You sail home untouched. Achilles, who chose glory over a long life, gets one more story. You get none.",
+e_achilles:{src:"Departs from Odyssey 9.502–505; Achilles among the dead, 11.467–491",end:"A dead man's name",text:"Polyphemus prays for Achilles to suffer. Achilles is already among the dead, so the curse has nowhere to land. You sail home untouched. Achilles, who chose glory over a long life, gets one more story. You get none.",
   note:"The lie still works, but it gives the fame away. Odysseus wants both safety and a name, and can rarely have both."},
-e_early:{end:"The curse that missed",text:"The men leave the bag alone. By evening twelve crews are walking up the beach at Ithaca. Poseidon's curse said you would come home late and alone. It was wrong.",
+e_early:{src:"Departs from Odyssey 10.28–33",end:"The curse that missed",text:"The men leave the bag alone. By evening twelve crews are walking up the beach at Ithaca. Poseidon's curse said you would come home late and alone. It was wrong.",
   note:"In this world a god's word fails. Homer's poem cannot allow that, so its Odysseus has to fall asleep."},
-e_sirens:{end:"The song",text:"They sing that they know everything that happened at Troy, and everything that will happen on earth. You take the steering oar and turn toward the meadow. There are bones in the grass.",
+e_sirens:{src:"Odyssey 12.184–191 (the song); departs from 12.178–179",end:"The song",text:"They sing that they know everything that happened at Troy, and everything that will happen on earth. You take the steering oar and turn toward the meadow. There are bones in the grass.",
   note:"The Sirens offer knowledge, not pleasure. Homer lets Odysseus hear it and live, which no one else does."},
-e_immortal:{end:"Immortal",text:"You never age and never die. The island is always the same. In Ithaca they stop saying your name. Somewhere a son is still waiting.",
+e_immortal:{src:"Departs from Odyssey 5.215–224",end:"Immortal",text:"You never age and never die. The island is always the same. In Ithaca they stop saying your name. Somewhere a son is still waiting.",
   note:"Homer's Odysseus chooses to be mortal and remembered. Here he is neither."},
-e_stay:{end:"Old on Ogygia",text:"You stay, and you stay mortal. Your hair goes white beside a goddess who does not change. She buries you above the beach, facing east toward Ithaca.",
+e_stay:{src:"Departs from Odyssey 5.215–224",end:"Old on Ogygia",text:"You stay, and you stay mortal. Your hair goes white beside a goddess who does not change. She buries you above the beach, facing east toward Ithaca.",
   note:"He keeps his humanity and gives up his home. The poem treats those two as one thing; this world splits them."},
-e_door:{end:"Killed at his own door",text:"One man against a hundred and eight. They laugh, and then they do not. Agamemnon's ghost warned you in the underworld not to come home openly.",
+e_door:{src:"Odyssey 11.454–456 (Agamemnon's warning)",end:"Killed at his own door",text:"One man against a hundred and eight. They laugh, and then they do not. Agamemnon's ghost warned you in the underworld not to come home openly.",
   note:"The disguise is not a detour. Without the lie there is no homecoming."},
-e_penelope:{end:"The queen's plan",text:"She tests you with the secret of the bed before she believes you. Then she takes over. The contest of the bow is her idea, announced on her terms. The suitors still die, and the victory is hers as much as yours.",
+e_penelope:{src:"Odyssey 19.570–581 (the contest); 23.173–206 (the bed)",end:"The queen's plan",text:"She tests you with the secret of the bed before she believes you. Then she takes over. The contest of the bow is her idea, announced on her terms. The suitors still die, and the victory is hers as much as yours.",
   note:"Readers still argue about how early Homer's Penelope sees through the beggar. Here she knows, and the ending becomes shared."},
-e_deal:{end:"The settlement",text:"They pay back every ox and every jar of wine, and go home to their fathers. Nobody dies in your hall. The twelve maids are never hanged. Ithaca is at peace by harvest.",
+e_deal:{src:"Odyssey 22.44–67 (the offer); 22.461–473 (the maids)",end:"The settlement",text:"They pay back every ox and every jar of wine, and go home to their fathers. Nobody dies in your hall. The twelve maids are never hanged. Ithaca is at peace by harvest.",
   note:"In Homer a suitor offers this deal after the first arrow, and Odysseus refuses. This world asks whether the slaughter was justice or choice."},
-e_homer:{end:"Homer's Odyssey",text:"You take the insults. You string the great bow no suitor could bend, and the hall runs with blood. Penelope tests you with the secret of the bed, and knows you.",
+e_homer:{src:"Odyssey 21.404–423; 22.1–41; 23.173–206",end:"Homer's Odyssey",text:"You take the insults. You string the great bow no suitor could bend, and the hall runs with blood. Penelope tests you with the secret of the bed, and knows you.",
   note:"This is the poem as told. Play again and look for the worlds it left out."}
 };
 var found={}, path=[], cur="start";
 var $=function(id){return document.getElementById(id)};
 $("total").textContent=Object.keys(S).filter(function(k){return S[k].end}).length;
 function show(id){
-  cur=id; var s=S[id], list=$("choices"); list.innerHTML="";
+  cur=id; var s=S[id], list=$("choices"); list.innerHTML=""; $("src").textContent=s.src||"";
   if(s.end){
     $("place").textContent="Ending: "+s.end; $("story").textContent=s.text;
     found[id]=1; $("found").textContent=Object.keys(found).length;
