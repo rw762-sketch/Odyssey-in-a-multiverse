@@ -57,13 +57,11 @@ button .k{flex:none}
 #path{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.35rem;font-size:.9rem}
 #path li{display:flex;gap:.75rem}
 #path .m{flex:none;width:1.6rem}
-#note{font-size:.9rem;margin:0}
 footer{font-size:.75rem;color:var(--faint)}
 </style>
 <section id="end" aria-live="polite">
   <h2>Your path</h2>
   <ol id="path"></ol>
-  <p id="note"></p>
 </section>
 <footer>Number keys choose.</footer>
 </div>
@@ -111,36 +109,21 @@ ithaca:{src:"Odyssey 13.429–438; 16.245–253",place:"Ithaca, twenty years aft
      {t:"Reveal yourself to Penelope in secret first",to:"e_penelope"},
      {t:"Offer the suitors a deal: repay everything and leave",to:"e_deal"}]},
 
-e_agamemnon:{src:"Odyssey 11.405–426 (Agamemnon's death); compare 3.162–164",end:"The feast at Mycenae",text:"You sail in Agamemnon's fleet to see the high king safely home. At Mycenae his wife Clytemnestra and her lover Aegisthus have a feast ready. You cannot protect him. He is cut down at the table, and his companions with him.",
-  note:"In Homer, Odysseus turns back briefly to please Agamemnon, then goes his own way. Agamemnon's murder is the poem's warning of what might be waiting in Ithaca."},
-e_season:{src:"Departs from Odyssey 9.224–229, where the crew ask to leave",end:"Home in a season",text:"All twelve ships reach Ithaca before winter. Telemachus grows up with a father. Penelope never weaves a shroud. No bard ever sings of it, because nothing happened.",
-  note:"This world keeps six hundred men alive and loses the poem."},
-e_guest:{src:"Departs from Odyssey 9.224–230; the wine is from 9.196–211",end:"The good guest",text:"Polyphemus comes home to a skin of strong wine and no strangers. He drinks alone and sleeps. You are already at sea. Nobody is eaten, nobody is blinded, and the fleet sails on.",
-  note:"The Cyclops episode is the poem's great test of hospitality. Here the guest behaves, so the host is never tested."},
-e_cave:{src:"Departs from Odyssey 9.364–367; compare 9.403–412",end:"Dead in the cave",text:"You blind him anyway. He screams that Odysseus is killing him, and this time the other Cyclopes understand and come. Nobody leaves the cave.",
-  note:"In Homer the false name is what saves him: the neighbours hear that Nobody is hurting Polyphemus and go home."},
-e_boulder:{src:"Odyssey 9.299–305, where he considers this and stops",end:"The boulder",text:"He dies in his sleep. Then you and your men put your shoulders to the stone across the door. It does not move. Only he could lift it.",
-  note:"Homer's Odysseus thinks of this plan and drops it for exactly this reason. Force fails here; only a trick opens the door."},
-e_nobody:{src:"Departs from Odyssey 9.500–505",end:"Nobody",text:"With no name to curse, Poseidon is never called. You reach Ithaca within the year with most of your men. You are safe, and you are not famous. The man who beat the Cyclops is called Nobody forever.",
-  note:"This world shows the trade at the centre of the poem: his name costs him ten years and every companion."},
-e_achilles:{src:"Departs from Odyssey 9.502–505; Achilles among the dead, 11.467–491",end:"A dead man's name",text:"Polyphemus prays for Achilles to suffer. Achilles is already among the dead, so the curse has nowhere to land. You sail home untouched. Achilles, who chose glory over a long life, gets one more story. You get none.",
-  note:"The lie still works, but it gives the fame away. Odysseus wants both safety and a name, and can rarely have both."},
-e_early:{src:"Departs from Odyssey 10.28–33",end:"The curse that missed",text:"The men leave the bag alone. By evening twelve crews are walking up the beach at Ithaca. Poseidon's curse said you would come home late and alone. It was wrong.",
-  note:"In this world a god's word fails. Homer's poem cannot allow that, so its Odysseus has to fall asleep."},
-e_sirens:{src:"Odyssey 12.184–191 (the song); departs from 12.178–179",end:"The song",text:"They sing that they know everything that happened at Troy, and everything that will happen on earth. You take the steering oar and turn toward the meadow. There are bones in the grass.",
-  note:"The Sirens offer knowledge, not pleasure. Homer lets Odysseus hear it and live, which no one else does."},
-e_immortal:{src:"Departs from Odyssey 5.215–224",end:"Immortal",text:"You never age and never die. The island is always the same. In Ithaca they stop saying your name. Somewhere a son is still waiting.",
-  note:"Homer's Odysseus chooses to be mortal and remembered. Here he is neither."},
-e_stay:{src:"Departs from Odyssey 5.215–224",end:"Old on Ogygia",text:"You stay, and you stay mortal. Your hair goes white beside a goddess who does not change. She buries you above the beach, facing east toward Ithaca.",
-  note:"He keeps his humanity and gives up his home. The poem treats those two as one thing; this world splits them."},
-e_door:{src:"Odyssey 11.454–456 (Agamemnon's warning)",end:"Killed at his own door",text:"One man against a hundred and eight. They laugh, and then they do not. Agamemnon's ghost warned you in the underworld not to come home openly.",
-  note:"The disguise is not a detour. Without the lie there is no homecoming."},
-e_penelope:{src:"Odyssey 19.570–581 (the contest); 23.173–206 (the bed)",end:"The queen's plan",text:"She tests you with the secret of the bed before she believes you. Then she takes over. The contest of the bow is her idea, announced on her terms. The suitors still die, and the victory is hers as much as yours.",
-  note:"Readers still argue about how early Homer's Penelope sees through the beggar. Here she knows, and the ending becomes shared."},
-e_deal:{src:"Odyssey 22.44–67 (the offer); 22.461–473 (the maids)",end:"The settlement",text:"They pay back every ox and every jar of wine, and go home to their fathers. Nobody dies in your hall. The twelve maids are never hanged. Ithaca is at peace by harvest.",
-  note:"In Homer a suitor offers this deal after the first arrow, and Odysseus refuses. This world asks whether the slaughter was justice or choice."},
-e_homer:{src:"Odyssey 21.404–423; 22.1–41; 23.173–206",end:"Homer's Odyssey",text:"You take the insults. You string the great bow no suitor could bend, and the hall runs with blood. Penelope tests you with the secret of the bed, and knows you.",
-  note:"This is the poem as told. Play again and look for the worlds it left out."}
+e_agamemnon:{src:"Departs from Odyssey 11.405–426 (Agamemnon's death)",end:"The feast at Mycenae",text:"You sail in Agamemnon's fleet to see the high king safely home. At Mycenae his wife Clytemnestra and her lover Aegisthus have a feast ready. You have never trusted a welcome. You see the hidden swords first, and you kill Aegisthus at the table. Agamemnon lives. Ithaca is still far away."},
+e_season:{src:"Departs from Odyssey 9.224–229, where the crew ask to leave",end:"Home in a season",text:"All twelve ships reach Ithaca before winter. Telemachus grows up with a father. Penelope never weaves a shroud. No bard ever sings of it, because nothing happened."},
+e_guest:{src:"Departs from Odyssey 9.224–230; the wine is from 9.196–211",end:"The good guest",text:"Polyphemus comes home to a skin of strong wine and no strangers. He drinks alone and sleeps. You are already at sea. Nobody is eaten, nobody is blinded, and the fleet sails on."},
+e_cave:{src:"Departs from Odyssey 9.364–367; compare 9.403–412",end:"Dead in the cave",text:"You blind him anyway. He screams that Odysseus is killing him, and this time the other Cyclopes understand and come. Nobody leaves the cave."},
+e_boulder:{src:"Odyssey 9.299–305, where he considers this and stops",end:"The boulder",text:"He dies in his sleep. Then you and your men put your shoulders to the stone across the door. It does not move. Only he could lift it."},
+e_nobody:{src:"Departs from Odyssey 9.500–505",end:"Nobody",text:"With no name to curse, Poseidon is never called. You reach Ithaca within the year with most of your men. You are safe, and you are not famous. The man who beat the Cyclops is called Nobody forever."},
+e_achilles:{src:"Departs from Odyssey 9.502–505; Achilles among the dead, 11.467–491",end:"A dead man's name",text:"Polyphemus prays for Achilles to suffer. Achilles is already among the dead, so the curse has nowhere to land. You sail home untouched. Achilles, who chose glory over a long life, gets one more story. You get none."},
+e_early:{src:"Departs from Odyssey 10.28–33",end:"The curse that missed",text:"The men leave the bag alone. By evening twelve crews are walking up the beach at Ithaca. Poseidon's curse said you would come home late and alone. It was wrong."},
+e_sirens:{src:"Odyssey 12.184–191 (the song); departs from 12.178–179",end:"The song",text:"They sing that they know everything that happened at Troy, and everything that will happen on earth. You take the steering oar and turn toward the meadow. There are bones in the grass."},
+e_immortal:{src:"Departs from Odyssey 5.215–224",end:"Immortal",text:"You never age and never die. The island is always the same. In Ithaca they stop saying your name. Somewhere a son is still waiting."},
+e_stay:{src:"Departs from Odyssey 5.215–224",end:"Old on Ogygia",text:"You stay, and you stay mortal. Your hair goes white beside a goddess who does not change. She buries you above the beach, facing east toward Ithaca."},
+e_door:{src:"Odyssey 11.454–456 (Agamemnon's warning)",end:"Killed at his own door",text:"One man against a hundred and eight. They laugh, and then they do not. Agamemnon's ghost warned you in the underworld not to come home openly."},
+e_penelope:{src:"Odyssey 19.570–581 (the contest); 23.173–206 (the bed)",end:"The queen's plan",text:"She tests you with the secret of the bed before she believes you. Then she takes over. The contest of the bow is her idea, announced on her terms. The suitors still die, and the victory is hers as much as yours."},
+e_deal:{src:"Odyssey 22.44–67 (the offer); 22.461–473 (the maids)",end:"The settlement",text:"They pay back every ox and every jar of wine, and go home to their fathers. Nobody dies in your hall. The twelve maids are never hanged. Ithaca is at peace by harvest."},
+e_homer:{src:"Odyssey 21.404–423; 22.1–41; 23.173–206",end:"Homer's Odyssey",text:"You take the insults. You string the great bow no suitor could bend, and the hall runs with blood. Penelope tests you with the secret of the bed, and knows you."}
 };
 var found={}, path=[], cur="start";
 var $=function(id){return document.getElementById(id)};
@@ -154,7 +137,7 @@ function show(id){
       var li=document.createElement("li"), m=document.createElement("span"), t=document.createElement("span");
       m.className="m"; m.textContent=(i+1)+"."; t.textContent=p.t; li.appendChild(m); li.appendChild(t); $("path").appendChild(li);
     });
-    $("note").textContent=s.note; $("end").classList.add("on");
+    $("end").classList.add("on");
     addBtn(list,1,"Play again in another world",function(){path=[];$("end").classList.remove("on");show("start")});
     return;
   }
