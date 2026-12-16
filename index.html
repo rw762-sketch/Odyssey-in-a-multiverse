@@ -30,7 +30,7 @@ h1{font-family:var(--display);font-weight:700;font-size:2rem;line-height:1.1;mar
 <div class="wrap">
 <header>
   <h1>Odyssey in Another World</h1>
-  <span class="meta">endings found <span id="found">0</span> of <span id="total">22</span></span>
+  <span class="meta">endings found <span id="found">0</span> of <span id="total">20</span></span>
 </header>
 
 <style>
@@ -74,16 +74,12 @@ start:{src:"Odyssey 9.37–40",place:"Troy",text:"You are Odysseus, king of Itha
      {t:"Follow Agamemnon home first, to protect him",to:"mycenae"}]},
 
 cave:{src:"Odyssey 9.216–230",place:"Cyclops’ cave",text:"You and your crew arrive at a cave full of cheeses and penned lambs. But you don’t see the owner here. Your men ask you to take the food and get back to the ships, but you are very curious about the host.",
-  c:[{t:"Wait in the cave to meet the owner",to:"trapped",homer:true},
+  c:[{t:"Wait in the cave to meet the owner",to:"escape",homer:true},
      {t:"Take the food and leave",to:"e_season"},
      {t:"Generously leave your best wine as a gift and go",to:"e_guest"}]},
 
-trapped:{src:"Odyssey 9.240–293; 9.353–367",place:"The Cyclops's cave",text:"Polyphemus shows up. He rolls a boulder across the door and eats two of your men. He asks for your name.",
-  c:[{t:"Say your name is Nobody",to:"escape",homer:true},
-     {t:"Tell him the truth: Odysseus of Ithaca",to:"e_cave"},
-     {t:"Say nothing, and kill him with your sword once he sleeps",to:"e_boulder"}]},
 
-escape:{src:"Odyssey 9.424–505",place:"Sea, away from the Cyclops's shore",text:"You blinded him as he slept and rode out under his sheep. Your ship is pulling away. He stands on the cliff, roaring, and still does not know who did this to him.",
+escape:{src:"Odyssey 9.424–505",place:"Sea, away from the Cyclops's shore",text:"The owner, the Cyclops Polyphemus, trapped you in the cave and ate two of your men. You blinded him as he slept and rode out under his sheep. Your ship is pulling away. He stands on the cliff, roaring, and still does not know who did this to him.",
   c:[{t:"Shout your real name across the water",to:"winds",homer:true},
      {t:"Row away in silence",to:"e_nobody"},
      {t:"Shout a dead man's name: Achilles",to:"e_achilles"}]},
@@ -132,8 +128,6 @@ mycenae:{src:"Odyssey 11.405–426",place:"Mycenae, Agamemnon's palace",text:"Yo
   c:[{t:"Sail on for home",to:"cave"}]},
 e_season:{src:"Odyssey 9.224–229",end:"Home in a season",text:"All twelve ships reach Ithaca before winter. Telemachus grows up with a father. Penelope is more than happy to see her husband back. The suitors flee from Ithaca in panic, in fear of Odysseus and his army. However, no poet will ever sing the story of the Odyssey, simply because nothing happened."},
 e_guest:{src:"Odyssey 9.196–211; 9.224–230",end:"The good guest",text:"Polyphemus comes home to a skin of strong wine and no strangers. He drinks alone and sleeps. You are already at sea. Nobody is eaten, nobody is blinded, and the fleet sails on."},
-e_cave:{src:"Odyssey 9.364–367; 9.403–412",end:"Dead in the cave",text:"You blind him anyway. He screams that Odysseus is killing him, and this time the other Cyclopes understand and come. Nobody leaves the cave."},
-e_boulder:{src:"Odyssey 9.299–305",end:"The boulder",text:"He dies in his sleep. Then you and your men put your shoulders to the stone across the door. It does not move. Only he could lift it."},
 e_nobody:{src:"Odyssey 9.500–505",end:"Nobody",text:"Polyphemus has no name to curse, so Poseidon never learns who blinded his son. You soon reach Ithaca safely with your crew. But then the story of Odysseus never happens. No poet will sing your story."},
 e_achilles:{src:"Odyssey 9.502–505; 11.467–491",end:"A dead man's name",text:"Polyphemus prays for Achilles to suffer. Achilles is already among the dead, so the curse has nowhere to land. You sail home untouched. Achilles, who chose glory over a long life, gets one more story. You get none."},
 e_early:{src:"Odyssey 10.28–33",end:"The curse that missed",text:"The men leave the bag alone. By evening twelve crews are walking up the beach at Ithaca. Poseidon's curse said you would come home late and alone. It was wrong."},
