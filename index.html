@@ -4,19 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Odyssey in Another World</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* Layout: one narrow column of text, like a page of a book. Black and white only. */
 :root{
   --paper:#ffffff; --ink:#0a0a0a; --faint:#6b6b6b; --rule:#0a0a0a;
-  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
-  --body:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --display:"Times New Roman",Times,serif;
+  --body:"Times New Roman",Times,serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0a0a0a;--ink:#ffffff;--faint:#9a9a9a;--rule:#ffffff;color-scheme:dark}}
 :root[data-theme="dark"]{--paper:#0a0a0a;--ink:#ffffff;--faint:#9a9a9a;--rule:#ffffff;color-scheme:dark}
 html,body{margin:0;background:var(--paper);color:var(--ink)}
-body{font-family:var(--body);font-size:16px;line-height:1.65}
+body{font-family:var(--body);font-size:18px;line-height:1.5}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -24,8 +23,8 @@ body{font-family:var(--body);font-size:16px;line-height:1.65}
 
 <style>
 .wrap{max-width:38rem;margin:0 auto;padding:2rem 1.25rem 4rem;display:flex;flex-direction:column;gap:1.75rem}
-header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:.75rem}
-h1{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;margin:0;letter-spacing:-.01em}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:.75rem}
+h1{font-family:var(--display);font-weight:700;font-size:2rem;line-height:1.1;margin:0}
 .meta{font-size:.8rem;color:var(--faint)}
 </style>
 <div class="wrap">
@@ -35,11 +34,11 @@ h1{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;mar
 </header>
 
 <style>
-#place{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--faint);margin:0}
-#story{font-family:var(--display);font-size:1.5rem;line-height:1.4;margin:0;text-wrap:pretty}
+#place{font-size:1rem;font-style:italic;color:var(--faint);margin:0}
+#story{font-family:var(--display);font-size:1.3rem;line-height:1.45;margin:0}
 #src{font-size:.75rem;color:var(--faint);margin:0}
 #choices{display:flex;flex-direction:column;gap:.6rem;margin:0;padding:0;list-style:none}
-button{font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--rule);padding:.7rem .9rem;text-align:left;width:100%;cursor:pointer;display:flex;gap:.75rem}
+button{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);padding:.6rem .8rem;text-align:left;width:100%;cursor:pointer;display:flex;gap:.75rem}
 button:hover,button:focus-visible{background:var(--ink);color:var(--paper);outline:none}
 button .k{flex:none}
 </style>
@@ -51,9 +50,9 @@ button .k{flex:none}
 </main>
 
 <style>
-#end{display:none;flex-direction:column;gap:.9rem;border-top:2px solid var(--rule);padding-top:1.25rem}
+#end{display:none;flex-direction:column;gap:.9rem;border-top:1px solid var(--rule);padding-top:1.25rem}
 #end.on{display:flex}
-#end h2{font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.14em;color:var(--faint);margin:0}
+#end h2{font-size:1rem;font-weight:bold;margin:0}
 #path{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.35rem;font-size:.9rem}
 #path li{display:flex;gap:.75rem}
 #path .m{flex:none;width:1.6rem}
