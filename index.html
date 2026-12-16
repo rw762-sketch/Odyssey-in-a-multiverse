@@ -31,7 +31,7 @@ h1{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;mar
 <div class="wrap">
 <header>
   <h1>Odyssey in Another World</h1>
-  <span class="meta">endings found <span id="found">0</span> of <span id="total">20</span></span>
+  <span class="meta">endings found <span id="found">0</span> of <span id="total">22</span></span>
 </header>
 
 <style>
@@ -114,9 +114,14 @@ thrinacia:{src:"Odyssey 12.245–259; 12.271–338",place:"Thrinacia, the island
      {t:"Eat the cattle with your men",to:"e_sun"}]},
 
 calypso:{src:"Odyssey 12.403–419; 5.203–210",place:"Ogygia, Calypso's island",text:"Your men ate the cattle of the Sun without listening to your warning. Zeus broke the last ship with lightning. You are the only one alive. You have no choice but to live seven years with the goddess Calypso. She offers you the chance to be immortal like a god.",
-  c:[{t:"Refuse, and build a raft",to:"ithaca",homer:true},
+  c:[{t:"Refuse, and build a raft",to:"phaeacians",homer:true},
      {t:"Accept",to:"e_immortal"},
      {t:"Refuse the gift, but stay with her because you have forgotten Penelope after more than 10 years",to:"e_stay"}]},
+
+phaeacians:{src:"Odyssey 5.291–493; 6.127–250; 8.536–586",place:"Scheria, the island of the Phaeacians",text:"Poseidon wrecks your raft in a storm. You wash up on the island of the Phaeacians with nothing. The princess Nausicaa finds you on the beach and sends you to her father, King Alcinous. He welcomes you without knowing who you are. At the feast he asks for your name and your story, and he hints that he would like you to marry his daughter.",
+  c:[{t:"Tell them who you are and ask for a ship home",to:"ithaca"},
+     {t:"Stay and marry Nausicaa",to:"e_nausicaa"},
+     {t:"Keep your name secret and ask only for a ship",to:"e_untold"}]},
 
 ithaca:{src:"Odyssey 13.429–438; 16.245–253",place:"Ithaca, twenty years after you left",text:"At last, you are home with the help of the Phaeacians, who also gave you countless gifts. But Athena tells you that one hundred and eight suitors are greedily eating your food and planning to marry Penelope. Athena has disguised you as an old beggar. You are planning your revenge.",
   c:[{t:"Stay disguised and wait for your moment",to:"e_homer",homer:true},
@@ -143,6 +148,8 @@ e_pigs:{src:"Odyssey 10.261–273",end:"The men left behind",text:"You listen to
 e_swine:{src:"Odyssey 10.233–243",end:"The pigsty",text:"You drink the wine. She touches you with her wand, and you fall on four legs. You still have your own mind. You remember Ithaca, and you cannot say its name."},
 e_guard:{src:"Odyssey 11.104–113",end:"The cattle untouched",text:"You do not sleep, and you do not leave the men alone. Nobody touches the cattle. When the wind turns, the last ship sails, and you reach Ithaca with the crew you have left."},
 e_sun:{src:"Odyssey 12.353–419",end:"The Sun's revenge",text:"You are as hungry as the men, and you eat with them. The meat moves and moans on the fire. When you sail, Zeus breaks the ship with lightning, and this time nobody is spared."},
+e_nausicaa:{src:"Odyssey 7.311–316",end:"The king's son-in-law",text:"You marry Nausicaa and live in a rich and peaceful country. Nobody there has heard of Ithaca. Penelope keeps waiting for a man who is alive and is not coming."},
+e_untold:{src:"Odyssey 9.1–38",end:"The story untold",text:"The Phaeacians carry a stranger home and never learn his name. You never tell them about the Cyclops, Circe or the Sirens. You were the only witness left, so nobody ever hears those stories."},
 e_noprophet:{src:"Odyssey 10.488–502",end:"Without the prophet",text:"You sail away from Circe without asking the dead. No one tells you the way home, and no one warns you what not to touch. The last ship wanders until the food runs out."},
 e_shades:{src:"Odyssey 11.152–224",end:"Among the dead",text:"Your mother's ghost tells you she died of missing you. You try three times to hold her, and three times she slips through your arms. You cannot make yourself leave. The ship waits for you, and then it does not."},
 e_homer:{src:"Odyssey 21.404–423; 22.1–41; 23.173–206",end:"Homer's Odyssey",text:"You take the insults. You string the great bow no suitor could bend, and the hall runs with blood. Penelope tests you with the secret of the bed, and knows you."}
