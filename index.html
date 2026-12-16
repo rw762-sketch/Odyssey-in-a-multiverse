@@ -31,7 +31,7 @@ h1{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;mar
 <div class="wrap">
 <header>
   <h1>Odyssey in Another World</h1>
-  <span class="meta">endings found <span id="found">0</span> of <span id="total">19</span></span>
+  <span class="meta">endings found <span id="found">0</span> of <span id="total">21</span></span>
 </header>
 
 <style>
@@ -93,22 +93,27 @@ winds:{src:"Odyssey 9.526–535; 10.19–33",place:"In sight of Ithaca",text:"He
   c:[{t:"Sleep at last",to:"circe",homer:true},
      {t:"Tell the crew what is in the bag",to:"e_early"}]},
 
-circe:{src:"Odyssey 10.118–132; 10.208–243; 10.275–306",place:"Circe's island",text:"Tragically, the crew opened the bag while you slept, and the wind blew you back across the sea. After that, the giants destroyed eleven of your ships, and only one is left. You land on an island. The men you send to explore find the house of the witch Circe. She gives them food and wine, then turns them into pigs. One man escapes and tells you. On your way to her house, the god Hermes offers you a herb that protects against her magic.",
+circe:{src:"Odyssey 10.118–132; 10.208–243; 10.275–306",place:"Circe's island",text:"Tragically, the crew opened the bag while you slept, and the wind blew you back across the sea. After that, the giants destroyed eleven of your ships, and only one is left. You land on another island with grief over the loss. The crews you send to explore the island find Circe’s house. She gives them food but later turns them into pigs. Luckily, one man escapes and tells you. On your way to her house, Hermes offers you a herb that protects against her magic.",
   c:[{t:"Take the herb and face Circe",to:"underworld"},
      {t:"Leave the men behind and sail away",to:"e_pigs"},
      {t:"Go without the herb and drink her wine",to:"e_swine"}]},
 
-underworld:{src:"Odyssey 10.466–495",place:"Circe's island, before the land of the dead",text:"Circe turned your men back into humans, and you stayed a year on her island. Now she tells you that before you can go home, you must sail to the land of the dead and ask the prophet Tiresias the way.",
+underworld:{src:"Odyssey 10.466–495",place:"Circe's island, before the land of the dead",text:"Circe turned your men back into humans, and you stayed a year on her island. Now she tells you that before you can go home, you must sail to the land of the dead and ask the prophet Tiresias for advice.",
   c:[{t:"Sail to the land of the dead and ask Tiresias",to:"sirens"},
      {t:"Refuse to go, and sail on without the prophecy",to:"e_noprophet"},
      {t:"Go, but stay there with your dead mother",to:"e_shades"}]},
 
-sirens:{src:"Odyssey 12.39–54",place:"Near the Sirens' island",text:"You come back from the land of the dead. Circe has warned you that the Sirens' song kills whoever hears it.",
-  c:[{t:"Wax for the crew; you listen, tied to the mast",to:"calypso",homer:true},
-     {t:"Wax in your own ears too",to:"calypso"},
+sirens:{src:"Odyssey 12.39–54",place:"Near the Sirens' island",text:"You come back from the land of the dead. Circe has warned you that the Sirens' song is deadly for whoever hears it. But you are still curious to know what it sounds like.",
+  c:[{t:"Wax for the crew; you listen, tied to the mast",to:"thrinacia",homer:true},
+     {t:"Wax in your own ears too",to:"thrinacia"},
      {t:"Listen with your hands free",to:"e_sirens"}]},
 
-calypso:{src:"Odyssey 12.403–419; 5.203–210",place:"Ogygia, Calypso's island",text:"Your men ate the cattle of the Sun, and Zeus broke the last ship with lightning. Every man is dead. You have lived seven years with the goddess Calypso. She offers to make you immortal.",
+thrinacia:{src:"Odyssey 12.245–259; 12.271–338",place:"Thrinacia, the island of the Sun",text:"After the Sirens, the monster Scylla takes six of your men. Your tired crew makes you land on the island where the Sun god keeps his cattle. Tiresias and Circe both warned you not to touch them. Then the wind blows the wrong way for a month, and the food runs out.",
+  c:[{t:"Go inland alone to pray to the gods",to:"calypso"},
+     {t:"Stay with the crew and guard the cattle",to:"e_guard"},
+     {t:"Eat the cattle with your men",to:"e_sun"}]},
+
+calypso:{src:"Odyssey 12.403–419; 5.203–210",place:"Ogygia, Calypso's island",text:"Your men ate the cattle of the Sun without listening to your warning. Zeus broke the last ship with lightning. You are the only one alive. You have lived seven years with the goddess Calypso. She offers to make you immortal.",
   c:[{t:"Refuse, and build a raft",to:"ithaca",homer:true},
      {t:"Accept",to:"e_immortal"},
      {t:"Refuse the gift, but stay with her",to:"e_stay"}]},
@@ -124,7 +129,7 @@ e_season:{src:"Odyssey 9.224–229",end:"Home in a season",text:"All twelve ship
 e_guest:{src:"Odyssey 9.196–211; 9.224–230",end:"The good guest",text:"Polyphemus comes home to a skin of strong wine and no strangers. He drinks alone and sleeps. You are already at sea. Nobody is eaten, nobody is blinded, and the fleet sails on."},
 e_cave:{src:"Odyssey 9.364–367; 9.403–412",end:"Dead in the cave",text:"You blind him anyway. He screams that Odysseus is killing him, and this time the other Cyclopes understand and come. Nobody leaves the cave."},
 e_boulder:{src:"Odyssey 9.299–305",end:"The boulder",text:"He dies in his sleep. Then you and your men put your shoulders to the stone across the door. It does not move. Only he could lift it."},
-e_nobody:{src:"Odyssey 9.500–505",end:"Nobody",text:"With no name to curse, Poseidon is never called. You reach Ithaca within the year with most of your men. You are safe, and you are not famous. The man who beat the Cyclops is called Nobody forever."},
+e_nobody:{src:"Odyssey 9.500–505",end:"Nobody",text:"Without knowing your name to curse, Poseidon doesn’t know who blinded his son. You reach Ithaca soon with your crew safely. However, the story of Odysseus won’t happen either. No poet will sing your story."},
 e_achilles:{src:"Odyssey 9.502–505; 11.467–491",end:"A dead man's name",text:"Polyphemus prays for Achilles to suffer. Achilles is already among the dead, so the curse has nowhere to land. You sail home untouched. Achilles, who chose glory over a long life, gets one more story. You get none."},
 e_early:{src:"Odyssey 10.28–33",end:"The curse that missed",text:"The men leave the bag alone. By evening twelve crews are walking up the beach at Ithaca. Poseidon's curse said you would come home late and alone. It was wrong."},
 e_sirens:{src:"Odyssey 12.178–191",end:"The song",text:"They sing that they know everything that happened at Troy, and everything that will happen on earth. You take the steering oar and turn toward the meadow. There are bones in the grass."},
@@ -135,6 +140,8 @@ e_penelope:{src:"Odyssey 19.570–581; 23.173–206",end:"The queen's plan",text
 e_deal:{src:"Odyssey 22.44–67; 22.461–473",end:"The settlement",text:"They pay back every ox and every jar of wine, and go home to their fathers. Nobody dies in your hall. The twelve maids are never hanged. Ithaca is at peace by harvest."},
 e_pigs:{src:"Odyssey 10.261–273",end:"The men left behind",text:"You listen to the man who escaped and run for the ship. Half your crew stay in Circe's pens as pigs. The rest of the men row away with you and do not look at you."},
 e_swine:{src:"Odyssey 10.233–243",end:"The pigsty",text:"You drink the wine. She touches you with her wand, and you fall on four legs. You still have your own mind. You remember Ithaca, and you cannot say its name."},
+e_guard:{src:"Odyssey 11.104–113",end:"The cattle untouched",text:"You do not sleep, and you do not leave the men alone. Nobody touches the cattle. When the wind turns, the last ship sails, and you reach Ithaca with the crew you have left."},
+e_sun:{src:"Odyssey 12.353–419",end:"The Sun's revenge",text:"You are as hungry as the men, and you eat with them. The meat moves and moans on the fire. When you sail, Zeus breaks the ship with lightning, and this time nobody is spared."},
 e_noprophet:{src:"Odyssey 10.488–502",end:"Without the prophet",text:"You sail away from Circe without asking the dead. No one tells you the way home, and no one warns you what not to touch. The last ship wanders until the food runs out."},
 e_shades:{src:"Odyssey 11.152–224",end:"Among the dead",text:"Your mother's ghost tells you she died of missing you. You try three times to hold her, and three times she slips through your arms. You cannot make yourself leave. The ship waits for you, and then it does not."},
 e_homer:{src:"Odyssey 21.404–423; 22.1–41; 23.173–206",end:"Homer's Odyssey",text:"You take the insults. You string the great bow no suitor could bend, and the hall runs with blood. Penelope tests you with the secret of the bed, and knows you."}
