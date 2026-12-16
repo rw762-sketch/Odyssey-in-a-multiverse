@@ -45,7 +45,7 @@ button .k{flex:none}
 </style>
 <main style="display:flex;flex-direction:column;gap:1.25rem">
   <p id="place">Troy</p>
-  <p id="story">Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years. The Greek fleet is breaking up, each king sailing for his own home.</p>
+  <p id="story">You are Odysseus, king of Ithaca, who has just come up with the trick to conquer Troy. You cannot wait to bring the twelve ships back to see your wife and son.</p>
   <p id="src"></p>
   <ul id="choices"><li><button type="button" id="c0"><span class="k">1</span><span>Set sail for home</span></button></li></ul>
 </main>
@@ -70,7 +70,7 @@ footer{font-size:.75rem;color:var(--faint)}
 // Each scene: place, text, and choices. A choice leads to another scene; homer:true marks the poem's own path.
 // Scenes whose name starts with e_ are endings.
 var S={
-start:{src:"Odyssey 9.37–40",place:"Troy",text:"Troy has fallen. You are Odysseus, king of Ithaca. You have twelve ships, and a wife and son you have not seen in ten years. The Greek fleet is breaking up, each king sailing for his own home.",
+start:{src:"Odyssey 9.37–40",place:"Troy",text:"You are Odysseus, king of Ithaca, who has just come up with the trick to conquer Troy. You cannot wait to bring the twelve ships back to see your wife and son.",
   c:[{t:"Set sail for home",to:"cave"},
      {t:"Follow Agamemnon home first, to protect him",to:"e_agamemnon"}]},
 
