@@ -74,17 +74,17 @@ start:{src:"Odyssey 9.37–40",place:"Troy",text:"You are Odysseus, king of Itha
   c:[{t:"Set sail for home",to:"cave"},
      {t:"Follow Agamemnon home first, to protect him",to:"e_agamemnon"}]},
 
-cave:{src:"Odyssey 9.216–230",place:"A cave on a strange shore",text:"The cave is full of cheeses and penned lambs. Its owner is out. Your men beg you to take the food and get back to the ships. You are curious about the host.",
+cave:{src:"Odyssey 9.216–230",place:"Cyclops’ cave",text:"You and your crew arrive at a cave full of cheeses and penned lambs. But you don’t see the owner here. Your men ask you to take the food and get back to the ships, but you are very curious about the host.",
   c:[{t:"Wait in the cave to meet the owner",to:"trapped",homer:true},
-     {t:"Take the food and leave, as the men ask",to:"e_season"},
-     {t:"Leave your best wine as a gift and go",to:"e_guest"}]},
+     {t:"Take the food and leave",to:"e_season"},
+     {t:"Generously leave your best wine as a gift and go",to:"e_guest"}]},
 
-trapped:{src:"Odyssey 9.240–293; 9.353–367",place:"The Cyclops's cave",text:"The owner is Polyphemus, a giant with one eye. He rolls a boulder across the door and eats two of your men. You pour him wine. He asks for your name.",
+trapped:{src:"Odyssey 9.240–293; 9.353–367",place:"The Cyclops's cave",text:"Polyphemus shows up, and he rolls a boulder across the door and eats two of your men. He asks for your name. You are weighing whether you should blind him.",
   c:[{t:"Say your name is Nobody",to:"escape",homer:true},
      {t:"Tell him the truth: Odysseus of Ithaca",to:"e_cave"},
      {t:"Say nothing, and kill him with your sword once he sleeps",to:"e_boulder"}]},
 
-escape:{src:"Odyssey 9.424–505",place:"At sea, off the Cyclops's shore",text:"You blinded him as he slept and rode out under his sheep. Your ship is pulling away. He stands on the cliff, roaring, and still does not know who did this to him.",
+escape:{src:"Odyssey 9.424–505",place:"Sea, away from the Cyclops's shore",text:"You blinded him as he slept and rode out under his sheep. Your ship is pulling away. He stands on the cliff, roaring, and still does not know who did this to him.",
   c:[{t:"Shout your real name across the water",to:"winds",homer:true},
      {t:"Row away in silence",to:"e_nobody"},
      {t:"Shout a dead man's name: Achilles",to:"e_achilles"}]},
