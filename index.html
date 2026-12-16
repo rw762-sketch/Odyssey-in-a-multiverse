@@ -31,7 +31,7 @@ h1{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;mar
 <div class="wrap">
 <header>
   <h1>Odyssey in Another World</h1>
-  <span class="meta">endings found <span id="found">0</span> of <span id="total">17</span></span>
+  <span class="meta">endings found <span id="found">0</span> of <span id="total">19</span></span>
 </header>
 
 <style>
@@ -90,10 +90,15 @@ escape:{src:"Odyssey 9.424–505",place:"Sea, away from the Cyclops's shore",tex
      {t:"Shout a dead man's name: Achilles",to:"e_achilles"}]},
 
 winds:{src:"Odyssey 9.526–535; 10.19–33",place:"In sight of Ithaca",text:"He heard your name and prayed to his father, Poseidon, to curse you on your way home. Then, you met Aeolus, keeper of the winds, who gave you a bag of wind to send the ship home. You have guarded the bag nine days without sleep. But, without your notice, your crew thinks the bag holds gold and plans to open it.",
-  c:[{t:"Sleep at last",to:"underworld",homer:true},
+  c:[{t:"Sleep at last",to:"circe",homer:true},
      {t:"Tell the crew what is in the bag",to:"e_early"}]},
 
-underworld:{src:"Odyssey 10.34–55; 10.118–132; 10.488–495",place:"Circe's island, before the land of the dead",text:"Tragically, the crew opened the bag while you slept, and the wind blew you back across the sea. After that, the giants destroyed eleven of your ships, and only one is left. You stayed a year on the island of the witch Circe. Now she tells you that before you can go home, you must sail to the land of the dead and ask the prophet Tiresias the way.",
+circe:{src:"Odyssey 10.118–132; 10.208–243; 10.275–306",place:"Circe's island",text:"Tragically, the crew opened the bag while you slept, and the wind blew you back across the sea. After that, the giants destroyed eleven of your ships, and only one is left. You land on an island. The men you send to explore find the house of the witch Circe. She gives them food and wine, then turns them into pigs. One man escapes and tells you. On your way to her house, the god Hermes offers you a herb that protects against her magic.",
+  c:[{t:"Take the herb and face Circe",to:"underworld"},
+     {t:"Leave the men behind and sail away",to:"e_pigs"},
+     {t:"Go without the herb and drink her wine",to:"e_swine"}]},
+
+underworld:{src:"Odyssey 10.466–495",place:"Circe's island, before the land of the dead",text:"Circe turned your men back into humans, and you stayed a year on her island. Now she tells you that before you can go home, you must sail to the land of the dead and ask the prophet Tiresias the way.",
   c:[{t:"Sail to the land of the dead and ask Tiresias",to:"sirens"},
      {t:"Refuse to go, and sail on without the prophecy",to:"e_noprophet"},
      {t:"Go, but stay there with your dead mother",to:"e_shades"}]},
@@ -128,6 +133,8 @@ e_stay:{src:"Odyssey 5.215–224",end:"Old on Ogygia",text:"You stay, and you st
 e_door:{src:"Odyssey 11.454–456",end:"Killed at his own door",text:"One man against a hundred and eight. They laugh, and then they do not. Agamemnon's ghost warned you in the underworld not to come home openly."},
 e_penelope:{src:"Odyssey 19.570–581; 23.173–206",end:"The queen's plan",text:"She tests you with the secret of the bed before she believes you. Then she takes over. The contest of the bow is her idea, announced on her terms. The suitors still die, and the victory is hers as much as yours."},
 e_deal:{src:"Odyssey 22.44–67; 22.461–473",end:"The settlement",text:"They pay back every ox and every jar of wine, and go home to their fathers. Nobody dies in your hall. The twelve maids are never hanged. Ithaca is at peace by harvest."},
+e_pigs:{src:"Odyssey 10.261–273",end:"The men left behind",text:"You listen to the man who escaped and run for the ship. Half your crew stay in Circe's pens as pigs. The rest of the men row away with you and do not look at you."},
+e_swine:{src:"Odyssey 10.233–243",end:"The pigsty",text:"You drink the wine. She touches you with her wand, and you fall on four legs. You still have your own mind. You remember Ithaca, and you cannot say its name."},
 e_noprophet:{src:"Odyssey 10.488–502",end:"Without the prophet",text:"You sail away from Circe without asking the dead. No one tells you the way home, and no one warns you what not to touch. The last ship wanders until the food runs out."},
 e_shades:{src:"Odyssey 11.152–224",end:"Among the dead",text:"Your mother's ghost tells you she died of missing you. You try three times to hold her, and three times she slips through your arms. You cannot make yourself leave. The ship waits for you, and then it does not."},
 e_homer:{src:"Odyssey 21.404–423; 22.1–41; 23.173–206",end:"Homer's Odyssey",text:"You take the insults. You string the great bow no suitor could bend, and the hall runs with blood. Penelope tests you with the secret of the bed, and knows you."}
